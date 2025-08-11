@@ -14,7 +14,7 @@ java {
 }
 
 application {
-    mainClass.set("com.dodo.ApplicationKt")
+    mainClass.set("com.dodo.notification.ApplicationKt")
 }
 
 repositories {
@@ -43,6 +43,7 @@ dependencies {
 
     // Logging
     implementation("io.github.oshai:kotlin-logging-jvm:5.1.0")
+    implementation("ch.qos.logback:logback-classic:1.4.14")
 
     // Testing
     testImplementation("io.ktor:ktor-server-test-host-jvm")
