@@ -1,6 +1,9 @@
 package com.dodo.notification
 
-import com.dodo.notification.plugins.configureRouting
+import com.dodo.notification.plugin.configureDatabase
+import com.dodo.notification.plugin.configureDependencyInjection
+import com.dodo.notification.plugin.configureRouting
+import com.dodo.notification.plugin.configureStatusPages
 import io.ktor.serialization.kotlinx.json.json
 import io.ktor.server.application.Application
 import io.ktor.server.application.install
@@ -14,6 +17,9 @@ fun main(args: Array<String>): Unit = EngineMain.main(args)
 fun Application.module() {
     configureRouting()
     configureSerialization()
+    configureDependencyInjection()
+    configureDatabase()
+    configureStatusPages()
 }
 
 fun Application.configureSerialization() {
