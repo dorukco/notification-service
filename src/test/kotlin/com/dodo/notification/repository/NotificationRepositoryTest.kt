@@ -3,14 +3,14 @@ package com.dodo.notification.repository
 import com.dodo.notification.model.CreateNotificationRequest
 import com.dodo.notification.model.NotificationType
 import com.dodo.notification.model.Notifications
-import org.jetbrains.exposed.sql.Database
-import org.jetbrains.exposed.sql.SchemaUtils
-import org.jetbrains.exposed.sql.transactions.transaction
 import kotlin.test.BeforeTest
 import kotlin.test.Test
 import kotlin.test.assertEquals
 import kotlin.test.assertNotNull
 import kotlin.test.assertNull
+import org.jetbrains.exposed.sql.Database
+import org.jetbrains.exposed.sql.SchemaUtils
+import org.jetbrains.exposed.sql.transactions.transaction
 
 class NotificationRepositoryTest {
 
@@ -114,7 +114,7 @@ class NotificationRepositoryTest {
 
         val found1 = repository.findById(result1.id)
         val found2 = repository.findById(result2.id)
-        
+
         assertNotNull(found1)
         assertNotNull(found2)
         assertEquals("First Notification", found1.name)

@@ -131,7 +131,10 @@ class NotificationServiceTest {
 
         mockkObject(Messenger)
         every { Messenger.fromString("discord") } returns mockMessenger
-        every { mockMessenger.sendMessage(expectedNotification) } returns MessengerResult(true, "Message sent successfully")
+        every { mockMessenger.sendMessage(expectedNotification) } returns MessengerResult(
+            true,
+            "Message sent successfully"
+        )
         every { notificationRepository.save(request) } returns expectedNotification
 
         val result = notificationService.addNotification(request)
@@ -161,7 +164,10 @@ class NotificationServiceTest {
 
         mockkObject(Messenger)
         every { Messenger.fromString("teams") } returns mockMessenger
-        every { mockMessenger.sendMessage(expectedNotification) } returns MessengerResult(false, "Failed to send message")
+        every { mockMessenger.sendMessage(expectedNotification) } returns MessengerResult(
+            false,
+            "Failed to send message"
+        )
         every { notificationRepository.save(request) } returns expectedNotification
 
         val result = notificationService.addNotification(request)

@@ -11,7 +11,6 @@ import io.ktor.server.netty.EngineMain
 import io.ktor.server.plugins.contentnegotiation.ContentNegotiation
 import kotlinx.serialization.json.Json
 
-
 fun main(args: Array<String>): Unit = EngineMain.main(args)
 
 fun Application.module() {

@@ -14,7 +14,7 @@ This repository contains the code for a notification service that supports multi
 
 ## Building the Docker image
 
-* Run `./gradlew build` to build the application. 
+* Run `./gradlew clean build` to build the application. 
 * Run `docker build -t notification-service .` to build a docker image.
 * Run `docker run -p 8080:8080 notification-service` to run the docker image.
 
