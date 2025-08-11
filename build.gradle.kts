@@ -43,9 +43,10 @@ dependencies {
 
     // Logging
     implementation("io.github.oshai:kotlin-logging-jvm:5.1.0")
-    implementation("ch.qos.logback:logback-classic:1.4.14")
 
     // Testing
-    testImplementation("io.ktor:ktor-server-tests-jvm")
-    testImplementation("kotlin-test-junit:1.9.22")
+    testImplementation("io.ktor:ktor-server-test-host-jvm")
+    testImplementation("io.ktor:ktor-client-content-negotiation-jvm")
+    testImplementation("org.jetbrains.kotlin:kotlin-test-junit5")
+    testImplementation("io.mockk:mockk:1.13.8")
 }
