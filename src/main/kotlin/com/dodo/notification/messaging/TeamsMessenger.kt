@@ -6,10 +6,12 @@ import io.github.oshai.kotlinlogging.KotlinLogging
 private val logger = KotlinLogging.logger {}
 
 class TeamsMessenger(
-    private val teamName: String = "Development Team"
+    private val channelName: String = "notifications"
 ) : Messenger() {
     override fun sendMessage(notification: Notification): MessengerResult {
-        logger.info { "Sending notification to Microsoft Teams ($teamName): ${notification.name}" }
+        logger.info { "Sending notification to Microsoft Teams #$channelName: ${notification.name}" }
+
+        //TODO messenger logic
 
         return MessengerResult(
             success = true,

@@ -11,6 +11,8 @@ class DiscordMessenger(
     override fun sendMessage(notification: Notification): MessengerResult {
         logger.info { "Sending notification to Discord channel #$channelName: ${notification.name}" }
 
+        //TODO messenger logic
+
         return MessengerResult(
             success = true,
             message = notification.description
